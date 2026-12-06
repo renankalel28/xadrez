@@ -1,0 +1,5 @@
+# O jogo funciona só com a biblioteca padrão do Python (3.8+ com tkinter).
+# Os pacotes abaixo são OPCIONAIS:
+
+Pillow        # estilo de peças "PNG" (e para rodar gerar_pecas.py)
+python-chess  # para usar o Stockfish como adversário (precisa também do programa Stockfish)
